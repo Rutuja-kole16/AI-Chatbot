@@ -16,7 +16,7 @@ function App() {
     try {
 
       const res = await fetch(
-        `http://127.0.0.1:8000/chat?prompt=${prompt}`,
+        `https://ai-chatbot-fzwm.onrender.com/chat?prompt=${prompt}`,
         {
           method: "POST"
         }
